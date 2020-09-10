@@ -9,18 +9,12 @@ In principle, the supply voltage for the circuit must equal the coil voltage of 
 Basically, the circuit has no hysteresis effect. However, when the supply has not regulated the actuation of the relay will lower the supply level somewhat. This lowers the internal threshold of the IC since the trigger point is defined as 2/3 of the supply level (pin 2). Therefore, the hysteresis of the circuit can be dimensioned as required by fitting a resistor in series with the supply. It is also possible to fit a resistor between pins 5 & 7 of the 555, as shown in the circuit diagram. The amount of hysteresis is inversely proportional to the value of the resistor, and 100k is a reasonable starting point for experiments. The sensitivity of the trigger circuit can be controlled if R1 is replaced with a 1M‎Ω potentiometer or preset.
 
 ### Parts List:
-| Resistors | | Capacitors |
-| --- | | --- |
-| R1 - 100 kΩ [1 Unit] | | C1 - 10 pF [1 Unit] |
-| R2 - 1 kΩ [1 Unit] |
-| R3 - LDR [1 Unit] | 
-| R4 - 10 kΩ [1 Unit] |
-
-* Semiconductors -
-> D1 - 1N 4148 [1 Unit]
-> IC1 - 555 [1 Unit]
-> Relay - 12V / 1Co [1 Unit]
-> IC Socket (8 pin) [1 Unit]
+| Resistors | Capacitors | Semiconductors & Other|
+| --- | --- | --- |
+| R1 - 100 kΩ [1 Unit] | C1 - 10 pF [1 Unit] | D1 - 1N 4148 [1 Unit] |
+| R2 - 1 kΩ [1 Unit] | IC1 - 555 [1 Unit] |
+| R3 - LDR [1 Unit] | Relay - 12V / 1Co [1 Unit]
+| R4 - 10 kΩ [1 Unit] | IC Socket (8 pin) [1 Unit]
 
 ### Function Table  :
 
