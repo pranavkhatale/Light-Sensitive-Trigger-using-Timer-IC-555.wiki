@@ -1,6 +1,6 @@
-Welcome to the Light-Sensitive-Trigger-using-Timer-IC-555 wiki!
+# **_Welcome to the Light-Sensitive-Trigger-using-Timer-IC-555 wiki!_**
 > 
-The circuit activates a relay upon detecting the absence of light on an LDR (light dependent resistor). It is particularly well suited to control outside lighting as used for driveways and garage entrances. 
+## The circuit activates a relay upon detecting the absence of light on an LDR (light dependent resistor). It is particularly well suited to control outside lighting as used for driveways and garage entrances. 
 
 Contrary to its normal use as an astable or monostable multivibrator, the Type 555 IC in this circuit functions as a comparator. To explain this rather unusual application. It is necessary to note that the operation of a 555 is normally as follows: the output goes high upon receipt of a trigger ( start ) pulse on input pin2. This pulse is a voltage whose level is lower than 1/3 of the supply voltage. The output goes low again when the voltage at the second input, pin 6, has briefly exceeded 2/3 of the supply level. In the present design, the second input is not used, but the output of the chip can none the less revert to the low state since pin6 is connected directly to the positive supply rail. This set up is accounted for by the accompanying Table taken from the 555's datasheets.
 
