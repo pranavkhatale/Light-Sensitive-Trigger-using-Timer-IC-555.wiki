@@ -20,4 +20,11 @@ D1 - 1N 4148
 IC1 - 555 
 Relay - 12V / 1Co 
 IC Socket
-FUNCTION TABLE RESET TRIGGER VOLTAGE ( 2 ) THRESHOLD VOLTAGE ( 6 ) OUTPUT ( 3 ) DISCHARGE SWITCH Low High High Irrelevant < 1 / 3VDD > 1 / 3VDD Irrelevant Irrelevant > 2 / 3VDD Low High Low On Off On
+
+Function Table  :
+
+| Reset (4) | Trigger Voltage (2) | Threshold Voltage (6) | Output (3) | Discharge Switch |
+| --- | --- | --- | --- | --- |
+| Low | Irrelevent | Irrelevent | Low | On |
+| High | <1/3 VDD | Irrelevent | High | Off |
+| High | >1/3 VDD | >2/3 VDD | Low | On |
