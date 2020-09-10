@@ -12,9 +12,9 @@ Basically, the circuit has no hysteresis effect. However, when the supply has no
 | Resistors | Capacitors | Semiconductors & Other|
 | --- | --- | --- |
 | R1 - 100 kΩ [1 Unit] | C1 - 10 pF [1 Unit] | D1 - 1N 4148 [1 Unit] |
-| R2 - 1 kΩ [1 Unit] | IC1 - 555 [1 Unit] |
-| R3 - LDR [1 Unit] | Relay - 12V / 1Co [1 Unit]
-| R4 - 10 kΩ [1 Unit] | IC Socket (8 pin) [1 Unit]
+| R2 - 1 kΩ [1 Unit] |   |IC1 - 555 [1 Unit] |
+| R3 - LDR [1 Unit] |   |Relay - 12V / 1Co [1 Unit] |
+| R4 - 10 kΩ [1 Unit] |   |IC Socket (8 pin) [1 Unit] |
 
 ### Function Table  :
 
