@@ -10,10 +10,10 @@ Basically, the circuit has no hysteresis effect. However, when the supply has no
 
 ### Parts List:
 * Resistors-
-> R1 - 100 kΩ [1 Unit]
-> R2 - 1 kΩ [1 Unit]
-> R3 - LDR [1 Unit]
-> R4 - 10 kΩ [1 Unit]
+ R1 - 100 kΩ [1 Unit]
+ R2 - 1 kΩ [1 Unit]
+ R3 - LDR [1 Unit]
+ R4 - 10 kΩ [1 Unit]
 * Capacitors -
 > C1 - 10 pF [1 Unit]
 * Semiconductors -
