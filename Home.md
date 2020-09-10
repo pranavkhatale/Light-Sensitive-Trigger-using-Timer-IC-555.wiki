@@ -7,3 +7,17 @@ Contrary to its normal use as an astable or monostable multivibrator, the Type 5
 In principle, the supply voltage for the circuit must equal the coil voltage of the relay. Do not apply more than 16V, however, as this may damage the IC 555. The current consumption of the circuit is 4mA, exclusive of the relay, at a supply level of 12V. Components R2 and C1 ensure a delay of about 10 seconds before the relay is energized so that the circuit is rendered insensitive to rapid changes in the light intensity.
 
 Basically, the circuit has no hysteresis effect. However, when the supply has not regulated the actuation of the relay will lower the supply level somewhat. This lowers the internal threshold of the IC since the trigger point is defined as 2/3 of the supply level (pin 2). Therefore, the hysteresis of the circuit can be dimensioned as required by fitting a resistor in series with the supply. It is also possible to fit a resistor between pins 5 & 7 of the 555, as shown in the circuit diagram. The amount of hysteresis is inversely proportional to the value of the resistor, and 100k is a reasonable starting point for experiments. The sensitivity of the trigger circuit can be controlled if R1 is replaced with a 1M‎Ω potentiometer or preset.
+### Parts List:
+Resistors-
+R1 - 100 kΩ
+R2 - 1 kΩ
+R3 - LDR 
+R4 - 10 kΩ 
+Capacitors -
+C1 - 10 pF
+Semiconductors -
+D1 - 1N 4148
+IC1 - 555 
+Relay - 12V / 1Co 
+IC Socket
+FUNCTION TABLE RESET TRIGGER VOLTAGE ( 2 ) THRESHOLD VOLTAGE ( 6 ) OUTPUT ( 3 ) DISCHARGE SWITCH Low High High Irrelevant < 1 / 3VDD > 1 / 3VDD Irrelevant Irrelevant > 2 / 3VDD Low High Low On Off On
