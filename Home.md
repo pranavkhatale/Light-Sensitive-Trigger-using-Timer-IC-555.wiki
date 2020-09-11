@@ -1,5 +1,5 @@
 # **_Welcome to the Light-Sensitive-Trigger-using-Timer-IC-555 wiki!_**
-
+![Project Image](https://github.com/pranavkhatale/Light-Sensitive-Trigger-using-Timer-IC-555/blob/master/Project%20Image.jpg?raw=true)
 > 
 ## The circuit activates a relay upon detecting the absence of light on an LDR (light dependent resistor). It is particularly well suited to control outside lighting as used for driveways and garage entrances. 
 
