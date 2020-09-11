@@ -25,3 +25,6 @@ Actually, within the fritzing image, I added a Red LED & 220Ω Resistor to test 
 | Low | Irrelevent | Irrelevent | Low | On |
 | High | <1/3 VDD | Irrelevent | High | Off |
 | High | >1/3 VDD | >2/3 VDD | Low | On |
+
+### Schematic Diagram:
+![Schematic Diagram](https://github.com/pranavkhatale/Light-Sensitive-Trigger-using-Timer-IC-555/blob/master/Schematic%20Diagram.jpg?raw=true)
